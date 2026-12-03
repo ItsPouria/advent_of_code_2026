@@ -1,0 +1,8 @@
+# Rust / Cargo build output (matches target/ in any day_N folder)
+target/
+
+# rustfmt backup files
+**/*.rs.bk
+
+# Windows PDB debug symbols
+*.pdb
